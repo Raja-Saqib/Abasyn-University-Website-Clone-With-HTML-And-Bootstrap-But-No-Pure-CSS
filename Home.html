@@ -1,0 +1,752 @@
+<HTML>
+    <HEAD>
+        <TITLE>Abasyn University Islamabad Campus</TITLE>
+        <LINK REL = "stylesheet" HREF = "CSSBootstrap/bootstrap.min.css" />
+        <LINK REL = "stylesheet" HREF = "CSSBootstrap/bootstrap-utilities.min.css" />
+        <LINK REL = "stylesheet" HREF = "bootstrap-icons-1.10.3/bootstrap-icons.css" />
+        <LINK REL = "stylesheet" HREF = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+        <SCRIPT SRC = "JQuery/jquery.min.js" ></SCRIPT>
+        <SCRIPT SRC = "JSBootstrap/bootstrap.min.js" ></SCRIPT>
+        <SCRIPT SRC = "JSBootstrap/bootstrap.bundle.min.js" ></SCRIPT>
+        <SCRIPT>
+            $(document).ready(function()
+            {
+                $("#myModal").modal('show');
+            });
+        </SCRIPT>
+        <SCRIPT>
+            window.addEventListener('scroll', function()
+            {
+            var place = document.body.scrollTop;
+            var alertOn = document.getElementById('calculate').offsetTop;
+                if(place < alertOn)
+                {
+                    $('.count').each(function () 
+                    {
+                    $(this).prop('Counter', 0).animate(
+                        {
+                            Counter: $(this).data('value')
+                        }, 
+                        {
+                            duration: 4000,
+                            easing: 'swing',
+                            step: function (now) 
+                            {                      
+                                $(this).text(Math.ceil(this.Counter));
+                            }
+                        });
+                    });
+                }
+                onceTime= true;
+            });
+        </SCRIPT>
+    </HEAD>
+    <BODY>
+        <DIV ID = "myModal" CLASS = "modal fade">
+            <DIV CLASS = "modal-dialog">
+                <DIV CLASS = "modal-content">
+                    <DIV CLASS = "modal-header">
+                        <H5 CLASS = "modal-title text-center text-success">Latest Updates</H5>
+                        <BUTTON TYPE = "button" CLASS = "close" DATA-BS-DISMISS = "modal">&times;</BUTTON>
+                    </DIV>
+                    <DIV CLASS = "modal-body">
+                        <IMG CLASS = "img-fluid"  SRC = "Abasyn_Spring_2023_banner.jpeg" />
+                    </DIV>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!-- TOP NAVIGATION AREAS FOR EXTERNAL LINKS-->
+        <DIV CLASS = "container-fluid bg-success">
+            <NAV CLASS = "navbar navbar-expand-sm">
+                <DIV CLASS = "container-fluid justify-content-center">
+                    <UL CLASS = "navbar-nav text-white">
+                        <LI CLASS = "nav-item">
+                            <I CLASS = "fa fa-envelope-open-o"></I>
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                admissions@abasynisb.edu.pk
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Abasyn Peshawar
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Online Resources
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Academic Calender
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                LMS
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Student Portal
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Alumni
+                            </A>
+                        </LI>
+                        <LI CLASS = "nav-item">
+                            <A HREF = "#" CLASS = "nav-link text-white">
+                                Jobs
+                            </A>
+                        </LI>
+                    </UL>
+                </DIV>
+            </NAV>
+        </DIV>
+        <!-- NAVIGATION MENU SECTION -->
+        <DIV CLASS = "container-fluid" >
+            <NAV CLASS = "navbar navbar-expand-sm bg-white">
+                <A HREF = "Home.html" CLASS = "navbar-brand">
+                    <IMG SRC = "Abasyn_Logo.png" />
+                </A>
+                <UL CLASS = "navbar-nav ms-auto">
+                    <LI CLASS = "nav-item dropdown">
+                        <A CLASS = "nav-link dropdown-toggle" DATA-BS-TOGGLE = "dropdown" HREF = "#">
+                        About Us
+                        </A>
+                        <UL CLASS = "dropdown-menu">
+                            <LI><A HREF = "#" CLASS = "dropdown-item">History</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Vision & Mission</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Objectives</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Message</A></LI>
+                        </UL>
+                    </LI>
+                    <LI CLASS = "nav-item dropdown" >
+                        <A CLASS = "nav-link dropdown-toggle" DATA-BS-TOGGLE = "dropdown" HREF = "#">
+                        Departments
+                        </A>
+                        <UL CLASS = "dropdown-menu">
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Computing</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Electrical Engineering</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Civil Engineering</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Management & Social Sciences</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Pharmacy</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Human Nutrition & Dietetics</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Rehabilitation and Health Sciences</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Life Sciences</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Department of Technology</A></LI>
+                        </UL>
+                    </LI>
+                    <LI CLASS = "nav-item dropdown position-static" >
+                        <A CLASS = "nav-link dropdown-toggle" DATA-BS-TOGGLE = "dropdown" HREF = "#">
+                        Academics
+                        </A>
+                        <UL CLASS = "dropdown-menu mt-0 w-100">
+                            <DIV CLASS = "row bg-white">
+                                <DIV CLASS = "col-3 px-3">
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3 text-success"><B>Graduate Programs</B></A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Biochemistry</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Computer Science</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Civil Engineering</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Data Science</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Electrical Engineering</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">M.Phil in Microbiology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">MS Project Management</A></LI>
+                                </DIV>
+                                <DIV CLASS = "col-3 px-3">
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3 text-success"><B>Undergraduate-Programs</B></A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Computer Science</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Software Engineering</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Civil Engineering</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Electrical Engineering</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">Bachelor in Business Administration</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS English(Language & Literature)</A></LI>
+                                </DIV>
+                                <DIV CLASS = "col-3 px-3">
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3 text-success"><B>Undergraduate-Programs</B></A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Psychology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Media & Communication Studies</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">Doctor of Pharmacy</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">Doctor of Physical Therapy</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Human Nutrition & Diet</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Radiology Technology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Vision Sciences</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Microbiology</A></LI>
+                                </DIV>
+                                <DIV CLASS = "col-3 px-3">
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3 text-success"><B>Undergraduate-Programs</B></A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Medical Lab Technology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BS Operation Theatre Technology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BSc Civil Engineering Technology</A></LI>
+                                    <LI><A HREF = "#" CLASS = "dropdown-item px-3">BSc Electrical Engineering Technology</A></LI>
+                                </DIV>
+                            </DIV>
+                        </UL>
+                    </LI>
+                    <LI CLASS = "nav-item dropdown" >
+                        <A CLASS = "nav-link dropdown-toggle" DATA-BS-TOGGLE = "dropdown" HREF = "#">
+                        Admissions
+                        </A>
+                        <UL CLASS = "dropdown-menu">
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Apply Online</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Admission Procedure</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Financial Aid & Scholarship</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Fee Structure</A></LI>
+                        </UL>
+                    </LI>
+                    <LI CLASS = "nav-item">
+                        <A HREF = "#" CLASS = "nav-link">
+                        Rules & Policies
+                        </A>
+                    </LI>
+                    <LI CLASS = "nav-item">
+                        <A HREF = "#" CLASS = "nav-link">
+                        Faculty
+                        </A>
+                    </LI>
+                    <LI CLASS = "nav-item">
+                        <A HREF = "#" CLASS = "nav-link">
+                        Research
+                        </A>
+                    </LI>
+                    <LI CLASS = "nav-item dropdown" >
+                        <A CLASS = "nav-link dropdown-toggle" DATA-BS-TOGGLE = "dropdown" HREF = "#">
+                        Downloads
+                        </A>
+                        <UL CLASS = "dropdown-menu">
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Admission Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Sample Entry Test</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Student Application Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Exam Retake Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Semester Registration Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Course add/drop Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Undergraduate Timetable</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Graduate Timetable</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Undergraduate Datesheet</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Graduate Datesheet</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Student Handbook</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Job Application Form</A></LI>
+                            <LI><A HREF = "#" CLASS = "dropdown-item">Faculty Handbook</A></LI>
+                        </UL>
+                    </LI>
+                    <LI CLASS = "nav-item">
+                        <A HREF = "#" CLASS = "nav-link">
+                        Contact Us
+                        </A>
+                    </LI>
+                </UL>
+            </NAV>
+        </DIV>
+        <!-- BANNER SLIDESHOW SECTION -->
+        <DIV CLASS = "container-fluid">
+            <DIV ID = "demo" CLASS = "carousel slide" DATA-BS-RIDE = "carousel">
+                <DIV CLASS = "carousel-indicators">
+                    <BUTTON TYPE = "button" DATA-BS-TARGET = "#demo" DATA-BS-SLIDE-TO = "0" CLASS = "active"></BUTTON>
+                    <BUTTON TYPE = "button" DATA-BS-TARGET = "#demo" DATA-BS-SLIDE-TO = "1"></BUTTON>
+                    <BUTTON TYPE = "button" DATA-BS-TARGET = "#demo" DATA-BS-SLIDE-TO = "2"></BUTTON>
+                </DIV>
+                <DIV CLASS = "carousel-inner">
+                    <DIV CLASS = "carousel-item active">
+                        <IMG SRC = "Abasyn_Spring_2023_banner.jpeg" ALT = "Abasyn SP 2023" CLASS = "d-block" WIDTH = "100%" HEIGHT = "500px" />
+                    </DIV>
+                    <DIV CLASS = "carousel-item">
+                        <IMG SRC = "slideshow1.jpg" ALT = "Abasyn students pic 1" CLASS = "d-block" WIDTH = "100%" HEIGHT = "500px" />
+                    </DIV>
+                    <DIV CLASS = "carousel-item">
+                        <IMG SRC = "slideshow2.jpg" ALT = "Abasyn students pic 2" CLASS = "d-block" WIDTH = "100%" HEIGHT = "500px" />
+                    </DIV>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!-- UNIVERSITY LIFE, SOCIETIES, ANSEC ALUMNI NAVIGATION -->
+        <DIV CLASS = "container-fluid">
+            <DIV CLASS = "row">
+                <DIV CLASS = "col-md-1 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <IMG SRC = "University_Life.png" WIDTH = "50px" HEIGHT = "50px" />
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-2 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <B CLASS = "text-Success">University Life</B>
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-1 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <IMG SRC = "Societies.png" WIDTH = "50px" HEIGHT = "50px" />
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-2 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <B CLASS = "text-success">Societies</B>
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-1 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <IMG SRC = "ANSEC.png" WIDTH = "50px" HEIGHT = "50px" />
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-2 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <B CLASS = "text-success">ANSEC</B>
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-1 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <IMG SRC = "Alumni.png" WIDTH = "50px" HEIGHT = "50px" />
+                    </A>
+                </DIV>
+                <DIV CLASS = "col-md-2 py-3">
+                    <A HREF = "#" CLASS = "nav-link">
+                        <B CLASS = "text-success">Alumni</B>
+                    </A>
+                </DIV>
+            </DIV>
+            <DIV CLASS = "row">
+                <DIV CLASS = "col-md-6">
+                    <IMG SRC = "UNIVERSITY SHREDDED 2.png" />
+                </DIV>
+                <DIV CLASS = "col-md-6">
+                    <H1 CLASS = "text-justify text-light">Abasyn University Islamabad Campus</H1>
+                    <P CLASS = "text-justify text-success">
+                        <STRONG>ADMISSIONS FOR SPRING 2023 ARE OPEN NOW</STRONG>
+                    </P>
+                    <P CLASS = "text-justify text-light">
+                        We at AUIC don't just impart quality education and strive to create a transformative impact 
+                        on society through academic excellence, we create a path of success for our students 
+                        by imparting relevant knowledge and skills, critical thinking, creativity, and a high 
+                        sense of social responsibility.
+                    </P>
+                    <BUTTON TYPE = "button" CLASS = "btn btn-success">
+                        Apply Now
+                    </BUTTON>
+                    <BUTTON TYPE = "button" CLASS = "btn btn-success">
+                        Download Prospectus
+                    </BUTTON>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!-- Why Choose Abasyn -->
+        <DIV CLASS = "container-fluid">
+            <DIV CLASS = "row">
+                <DIV CLASS = "col-md-4"></DIV>
+                <DIV CLASS = "col-md-4 text-center text-success">
+                    <H3><B>Why Choose Abasyn</B></H3>
+                    <HR />
+                </DIV>
+                <DIV CLASS = "col-md-4"></DIV>
+            </DIV>
+        </DIV>
+        <!-- Quality Education, Professional Development, Industry Academia Linkage, Career Counselling -->
+        <DIV CLASS = "container-fluid">
+            <DIV CLASS = "row bg-success">
+                <DIV CLASS = "col-md-3">
+                    <IMG CLASS = "img-fluid" SRC = "1Quality.png" ALT = "" WIDTH = "20%" />
+                    <H3 CLASS = "text-light">Quality Education</H3>
+                    <P CLASS = "text-justify text-light">
+                        AUIC provides student-centered outcome based education essentially focusing on quality academic delivery in its 
+                        classrooms, laboratories, and other learning arenas.
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3">
+                    <IMG CLASS = "img-fluid" SRC = "2develop.png" ALT = "" WIDTH = "20%" />
+                    <H3 CLASS = "text-light">Professional Development</H3>
+                    <P CLASS = "text-justify text-light">
+                        AUIC professional development program helps participants to develop core competencies and professional skills to achieve their goals 
+                        and objectives.
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3">
+                    <IMG CLASS = "img-fluid" SRC = "3Industry.png" ALT = "" WIDTH = "20%" />
+                    <H3 CLASS = "text-light">Industry Academia Linkage</H3>
+                    <P CLASS = "text-justify text-light">
+                        AUIC has developed linkages with a range of professional organizations for internships and career opportunities through its Industrial 
+                        Liaison and Placement Cell (ILPC).
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3">
+                    <IMG CLASS = "img-fluid" SRC = "4Career.png" ALT = "" WIDTH = "20%" />
+                    <H3 CLASS = "text-light">Career Counselling</H3>
+                    <P CLASS = "text-justify text-light">
+                        Our career counselling office advices students on career development by offering relevant seminars and workshops on job search, 
+                        professional growth, and lifelong learning.
+                    </P>
+                </DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS = "container-fluid mt-5">
+            <DIV CLASS = "row">
+                <DIV CLASS = "col-md-7">
+                    <DIV CLASS = "row">
+                        <DIV CLASS = "col-md-4">
+                            <H3 CLASS = "text-success">News & Updates</H3>
+                        </DIV>
+                        <DIV CLASS = "col-md-8">
+                            <HR />
+                        </DIV>
+                        <DIV CLASS = "row m-lg-2">
+                            <DIV CLASS = "col-md-6">
+                                <A HREF = "#"><IMG CLASS = "img-fluid" SRC = "news1.jpeg" ALT = "" /></A>
+                                <A HREF = "#" CLASS = "nav-link"><P CLASS = "mt-5 text-secondary">2022-12-28</P></A>
+                                <P CLASS = "text-justify">
+                                    Students of civil engineering department Abasyn university Islamabad visited Mangla dam on 
+                                    December 24,2022. The purpose of visit was to introduce students with the practical knowledge 
+                                    of dam and power generation. Students learned about several technical features of dam and 
+                                    function. It was a very productive educational trip. 
+                                </P>
+                            </DIV>
+                            <DIV CLASS = "col-md-6">
+                                <DIV CLASS = "row">
+                                    <DIV CLASS = "col-3">
+                                        <A HREF = "#"><IMG CLASS = "img-fluid" SRC = "news2.png" ALT = "" /></A>
+                                    </DIV>
+                                    <DIV CLASS = "col-9">
+                                        <A HREF = "#" CLASS = "nav-link"><P CLASS = "text-secondary">2022-12-26</P></A>
+                                        <P CLASS = "text-justify">
+                                            Directorate of Electronic Media and Publications (DEMP), Ministry of Information & Broadcasting 
+                                            organized Nation Competitions of Singing, Painting, Calligraphy and Documentary. Our students 
+                                            Muhammad Bilal from Electrical Engineering, Dua Zulfiqar from BS English and Maha Safdar (Kizel) 
+                                            participated in these categories. 
+                                        </P>
+                                    </DIV>
+                                </DIV>
+                                <DIV CLASS = "row">
+                                    <DIV CLASS = "col-3">
+                                        <A HREF = "#"><IMG CLASS = "img-fluid" SRC = "news3.jpeg" ALT = "" /></A>
+                                    </DIV>
+                                    <DIV CLASS = "col-9">
+                                        <A HREF = "#" CLASS = "nav-link"><P CLASS = "text-secondary">2022-12-12</P></A>
+                                        <P CLASS = "text-justify">
+                                            The students of Radiology Technology and Human Nutrition & Dietetics had an opportunity to work 
+                                            with senior doctors during a free medical camp organized by Grace Medical Center Islamabad on 
+                                            11th December 2022. 
+                                        </P>
+                                    </DIV>
+                                </DIV>
+                                <DIV CLASS = "row">
+                                    <DIV CLASS = "col-3">
+                                        <A HREF = "#"><IMG CLASS = "img-fluid" SRC = "news4.jpeg" ALT = "" /></A>
+                                    </DIV>
+                                    <DIV CLASS = "col-9">
+                                        <A HREF = "#" CLASS = "nav-link"><P CLASS = "text-secondary">2022-12-12</P></A>
+                                        <P CLASS = "text-justify">
+                                            Students of Abasyn University Islamabad Campus attended One Day Demonstration Class on 
+                                            “Self Defence” arranged by Islamabad Police at Police Headquarters, Sector H-11. Students 
+                                            were trained with self-defence strategies and actions. Other activities including Repelling 
+                                            from 100 feet tower, shooting practice, tug of war etc. were also conducted by the 
+                                            well-trained staff of Islamabad Police. 
+                                        </P>
+                                    </DIV>
+                                </DIV>
+                            </DIV>
+                        </DIV>
+                    </DIV>
+                </DIV>
+                <DIV CLASS = "col-md-5 mt-3 bg-success">
+                    <DIV CLASS = "container-fluid text-light">
+                        <DIV CLASS = "row">
+                            <DIV CLASS = "col">
+                                <H4>
+                                    Quick Link
+                                </H4>
+                            </DIV>
+                        </DIV>
+                        <DIV CLASS = "row">
+                            <DIV CLASS = "col">
+                                <H6>
+                                    LMS
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Student Portal
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Apply Online
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Undergraduate Timetable
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Graduate Timetable
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Graduate Datesheet
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Undergraduate Datesheet
+                                </H6>
+                                <HR/>
+                                <BR/>
+                                <H6>
+                                    Scholarship
+                                </H6>
+                                <HR/>
+                                <BR/> 
+                            </DIV>
+                        </DIV>
+                    </DIV>
+                </DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS = "container-fluid">
+            <A HREF = "https://youtu.be/ViBLgA7OU_I" TARGET = "_blank">
+                <IMG CLASS = "img-fluid" SRC = "video-banner.PNG" ALT = "" />
+            </A>
+        </DIV>
+        <DIV CLASS = "container-fluid mt-5">
+            <DIV CLASS = "row">
+                <DIV CLASS = "col-md-7">
+                    <DIV CLASS = "row">
+                        <DIV CLASS = "col-md-6">
+                            <IMG CLASS = "img-fluid" SRC = "events-banner.jpeg" ALT = "" />
+                            <DIV CLASS = "row mt-5">
+                                <DIV CLASS = "col-2 text-success">
+                                    <P CLASS = "text-success">
+                                        15 <BR />
+                                        DEC
+                                    </P>
+                                    <HR />
+                                </DIV>
+                                <DIV CLASS = "col-10">
+                                    <P CLASS = "text-justify">
+                                        Abasyn University Islamabad Campus is going to celebrate its 
+                                        10th Anniversary on 15th of December 2022. Tickets for event 
+                                        can be purchased from finance office.
+                                    </P>
+                                    <P>
+                                        12:00:00
+                                    </P>
+                                </DIV>
+                            </DIV>
+                        </DIV>
+                        <DIV CLASS = "col-md-6">
+                            <DIV CLASS = "row">
+                                <DIV CLASS = "text-info">
+                                    <H6>
+                                        Upcoming Events
+                                    </H6>
+                                </DIV>
+                                <DIV CLASS = "col-6 text-bg-light">
+                                    <HR />
+                                </DIV>
+                            </DIV>
+                            <DIV CLASS = "row mt-5">
+                                <DIV CLASS = "col-2 text-success">
+                                    <P CLASS = "text-success">
+                                        15 <BR />
+                                        DEC
+                                    </P>
+                                    <HR />
+                                </DIV>
+                                <DIV CLASS = "col-10">
+                                    <P CLASS = "text-justify">
+                                        Abasyn University Islamabad Campus is going to celebrate its 10th Anniversary on 15th of December 2022. Tickets for event can be purchased from finance office
+                                    </P>
+                                    <P>
+                                        12:00:00
+                                    </P>
+                                </DIV>
+                            </DIV>
+                            <DIV CLASS = "row mt-5">
+                                <DIV CLASS = "col-2 text-success">
+                                    <P CLASS = "text-success">
+                                        15 <BR />
+                                        DEC
+                                    </P>
+                                    <HR />
+                                </DIV>
+                                <DIV CLASS = "col-10">
+                                    <P CLASS = "text-justify">
+                                        Abasyn University Islamabad Campus is going to celebrate its 10th Anniversary on 15th of December 2022. Tickets for event can be purchased from finance office
+                                    </P>
+                                    <P>
+                                        12:00:00
+                                    </P>
+                                </DIV>
+                            </DIV>
+                            <DIV CLASS = "row mt-5">
+                                <DIV CLASS = "col-2 text-success">
+                                    <P CLASS = "text-success">
+                                        15 <BR />
+                                        DEC
+                                    </P>
+                                    <HR />
+                                </DIV>
+                                <DIV CLASS = "col-10">
+                                    <P CLASS = "text-justify">
+                                        Abasyn University Islamabad Campus is going to celebrate its 10th Anniversary on 15th of December 2022. Tickets for event can be purchased from finance office
+                                    </P>
+                                    <P>
+                                        12:00:00
+                                    </P>
+                                </DIV>
+                            </DIV>
+                        </DIV>
+                    </DIV>
+                </DIV>
+                <DIV CLASS = "col-md-5 bg-success">
+                    <DIV CLASS = "text-light text-center">
+                        <H3>
+                            <I CLASS = "fa fa-facebook"></I>
+                            Facebook
+                        </H3>
+                        <IFRAME SRC = "https://www.facebook.com/AbasynUniversityIslamabad/" 
+                        TITLE = "Facebook Page" WIDTH = "292px" HEIGHT = "380px"></IFRAME>
+                    </DIV>
+                </DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS = "container-fluid bg-success text-light m-1" ID = "calculate">
+            <DIV CLASS = "row text-center">
+                <DIV CLASS = "col-md-3 py-lg-5">
+                    <I CLASS = "bi bi-book fa-5x ms-auto"></I><BR />
+                    <P CLASS = "display-6">
+                        <SPAN CLASS = "count" DATA-VALUE = "36">0</SPAN>
+                        <SPAN>+</SPAN><BR />
+                        PROGRAMMES
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3 py-lg-5">
+                    <I CLASS = "bi bi-person-badge fa-5x ms-auto"></I><BR />
+                    <P CLASS = "display-6">
+                        <SPAN CLASS = "count" DATA-VALUE = "4000">0</SPAN>
+                        <SPAN>+</SPAN><BR />
+                        STUDENTS
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3 py-lg-5">
+                    <I CLASS = "fa fa-graduation-cap fa-5x ms-auto"></I><BR />
+                    <P CLASS = "display-6">
+                        <SPAN CLASS = "count" DATA-VALUE = "1100">0</SPAN>
+                        <SPAN>+</SPAN><BR />
+                        ALUMNI
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-md-3 py-lg-5">
+                    <IMG SRC = "faculty.png" CLASS = "ms-auto" WIDTH = "80px" HEIGHT = "80px" /><BR />
+                    <P CLASS = "display-6">
+                        <SPAN CLASS = "count " DATA-VALUE = "170">0</SPAN>
+                        <SPAN>+</SPAN><BR />
+                        FACULTY
+                    </P>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!--BOTTOM QUICK LINKS-->
+        <DIV CLASS = "container-fluid text-light bg-success">
+            <DIV CLASS = "row ms-2 py-5">
+                <DIV CLASS = "col-3">
+                    <IMG CLASS = "pb-5" SRC = "logo1.png" />
+                    <P>
+                        Park Road, Chak Shahzad, Islamabad, <BR />
+                        Pakistan
+                    </P>
+                    <P>
+                        +92 51 111 222 796
+                    </P>
+                    <P>
+                        <A HREF = "#" CLASS = "nav-link">
+                            info@abasynisb.edu.pk
+                        </A>
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-3">
+                    <P CLASS = "text-center text-white text-opacity-75"><B>Administration<HR /></B></P>
+                    <P>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Exam Cell</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Human Resource</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Admission Office</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Finance Office</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Student Affairs</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Registrar Office</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Quality Enhancement Cell</A>
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-3">
+                    <P CLASS = "text-center text-white text-opacity-75"><B>Quick Links<HR /></B></P>
+                    <P>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">LMS</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Student Portal</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Apply Online</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Facebook</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Twitter</A>
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-3">
+                    <P CLASS = "text-center text-white text-opacity-75"><B>Academics<HR /></B></P>
+                    <P>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Scholarships</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Financial Aid</A>
+                        <A HREF = "#" CLASS = "nav-link text-center pb-3">Academic Calendar</A>
+                    </P>
+                </DIV>
+            </DIV>
+        </DIV>
+        <DIV CLASS = "container-fluid bg-dark">
+            <DIV CLASS = "row py-5">
+                <DIV CLASS = "col-10 ps-3">
+                    <P CLASS = "text-white-50">
+                        Copyright All Right Reserved 2021, Abasyn Universiy Islamabad
+                    </P>
+                </DIV>
+                <DIV CLASS = "col-2 ps-5">
+                    <A HREF = "#" CLASS = "p-3 link-dark">
+                        <I CLASS = "fa fa-facebook text-white"></I>
+                    </A>
+                    <A HREF = "#" CLASS = "p-3 link-dark">
+                        <I CLASS = "fa fa-twitter text-white"></I>
+                    </A>
+                    <A HREF = "#" CLASS = "p-3 link-dark">
+                        <I CLASS = "fa fa-instagram text-white"></I>
+                    </A>
+                    </DIV>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!--
+         footer section -->
+         <!--
+        <div class="footer-div">
+            <div class="row mr-5">
+                <div class="col-md-10">
+                    <p>
+                        Copyright All Right Reserved 2021, Abasyn Universiy Islamabad
+                    </p>
+                </div>
+                <div class="col-md-2">
+                    <div class="row">
+                        <div class="col-4 nopadding">
+                            <a href="" target="_blank">
+                                <img class="img-fluid" src="assets/images/facebook-icon.png" alt="">
+                            </a>
+                        </div>
+                        <div class="col-4 nopadding">
+                            <a href="" target="_blank">
+                                <img class="img-fluid" src="assets/images/twitter-icon.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col-4 nopadding">
+                            <a href="" target="_blank">
+                                <img class="img-fluid" src="assets/images/instragram-icon.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    -->
+    </BODY>
+</HTML>
